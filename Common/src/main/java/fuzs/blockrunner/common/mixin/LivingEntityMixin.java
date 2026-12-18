@@ -46,7 +46,7 @@ abstract class LivingEntityMixin extends Entity {
     }
 
     @Inject(method = "checkFallDamage", at = @At("HEAD"))
-    protected void checkFallDamage(double y, boolean onGround, BlockState state, BlockPos pos, CallbackInfo callback) {
+    protected void checkFallDamage(boolean onGround, BlockState state, BlockPos pos, CallbackInfo callback) {
         // also run this client-side for players to counter server delay when calculating fov effects
         if ((!this.level().isClientSide() || LivingEntity.class.cast(this) instanceof Player) && onGround
                 && this.fallDistance > 0.0F) {
