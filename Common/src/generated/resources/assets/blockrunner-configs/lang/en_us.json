@@ -1,0 +1,11 @@
+{
+  "blockrunner.configuration.block_speed_item_tooltip": "Block Speed Item Tooltip",
+  "blockrunner.configuration.block_speed_item_tooltip.button": "Edit",
+  "blockrunner.configuration.block_speed_item_tooltip.tooltip": "§eAdd a tooltip to blocks that have an altered block speed with the multiplier.§r\n§6Default Value: true§r",
+  "blockrunner.configuration.disable_field_of_view_changes": "Disable Field Of View Changes",
+  "blockrunner.configuration.disable_field_of_view_changes.button": "Edit",
+  "blockrunner.configuration.disable_field_of_view_changes.tooltip": "§ePrevent running on blocks with higher speeds from changing the field of view.§r\n§6Default Value: true§r",
+  "blockrunner.configuration.section.blockrunner.client.toml": "%s Client Settings",
+  "blockrunner.configuration.section.blockrunner.client.toml.title": "%s Client Configuration",
+  "blockrunner.configuration.title": "%s Configuration"
+}
